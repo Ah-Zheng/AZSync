@@ -1,0 +1,9 @@
+{"count":100,"mode":"initial","list":1,"reads":100,"bytes":102400,"ms":1.66}
+{"count":100,"mode":"known-change","list":0,"reads":1,"bytes":1024,"ms":0.03}
+{"count":100,"mode":"rescan","list":1,"reads":100,"bytes":102400,"ms":1.24}
+{"count":1000,"mode":"initial","list":1,"reads":1000,"bytes":1024000,"ms":14.56}
+{"count":1000,"mode":"known-change","list":0,"reads":1,"bytes":1024,"ms":0.05}
+{"count":1000,"mode":"rescan","list":1,"reads":1000,"bytes":1024000,"ms":13.79}
+{"count":10000,"mode":"initial","list":1,"reads":10000,"bytes":10240000,"ms":132.97}
+{"count":10000,"mode":"known-change","list":0,"reads":1,"bytes":1024,"ms":0.03}
+{"count":10000,"mode":"rescan","list":1,"reads":10000,"bytes":10240000,"ms":122.7}

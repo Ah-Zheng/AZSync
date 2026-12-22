@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/azsync-core", "crates/azsync-engine", "crates/azsync-webdav", "poc/05-10-crypto"]
+resolver = "3"

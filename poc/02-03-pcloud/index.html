@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://*.pcloud.com; base-uri 'none'; form-action 'none'">
+<title>AZSync pCloud PoC</title>
+<h1>AZSync pCloud PoC</h1>
+<p>限隔離測試帳號。授權後只在此頁記憶體保留權杖，重新整理即清除。</p>
+<label>公開 Client ID <input id="client"></label>
+<button id="login">重新授權</button>
+<p><label>空白測試資料夾 ID <input id="folder"></label>
+<label><input type="checkbox" id="write">允許新增並保留一份隨機測試檔，測試增量和下載</label></p>
+<button id="run" disabled>開始測試</button>
+<pre id="output"></pre>
+<script type="module" src="./page.mjs"></script></html>
